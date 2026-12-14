@@ -1,0 +1,32 @@
+*{box-sizing:border-box}
+body{margin:0;background:#FBF6EC;color:#1E2A3A;font-family:'Assistant',sans-serif;font-size:19px;line-height:1.75}
+a{color:#1F5FBF}a:hover{color:#163F80}
+.wrap{max-width:680px;margin:0 auto;padding:40px 24px}
+.center{text-align:center}
+.top{max-width:980px;margin:0 auto;padding:18px 24px;display:flex;justify-content:space-between;align-items:center}
+.top a{font-weight:700;text-decoration:none;color:#1E2A3A}
+.logo{font-family:'Secular One',sans-serif;font-weight:400!important;font-size:24px}
+h1,h2{font-family:'Secular One',sans-serif;font-weight:400;line-height:1.15}
+h1{font-size:clamp(40px,8vw,60px);margin:16px 0}
+h2{font-size:34px;margin:0 0 20px}
+.hero-art{width:100%;max-width:340px;height:auto;display:block;margin:0 auto}
+.lede{font-size:22px;margin:0 0 24px}
+.bio{text-align:right}.bio p{margin:0 0 14px}
+.btn{display:inline-block;background:#1F5FBF;color:#fff!important;text-decoration:none;font-weight:700;padding:12px 26px;border-radius:999px;border:0;font:inherit;font-weight:700;cursor:pointer;min-height:44px}
+.btn:hover{background:#163F80}
+.cards{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.card{display:flex;flex-direction:column;gap:4px;background:#fff;border:2px solid #1E2A3A;border-radius:18px;padding:22px 24px;text-decoration:none;color:#1E2A3A}
+.card:hover{background:#FFF8E6}
+.num{font-weight:700;color:#B2481A}
+.ct{font-family:'Secular One',sans-serif;font-size:26px;line-height:1.2}
+.tz{color:#4A5566;font-size:17px}
+.post p{margin:0 0 18px}.post .b{font-weight:700}
+.pn{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:32px 0;font-weight:700}
+.soon{color:#4A5566}
+.talk{border-top:2px solid #1E2A3A;padding-top:32px;margin-top:16px}
+.talk form{display:grid;gap:14px}
+.talk label{display:grid;gap:4px;font-weight:600}
+.talk input,.talk textarea{font:inherit;font-weight:400;padding:10px 12px;border:2px solid #1E2A3A;border-radius:10px;background:#fff}
+.talk button{justify-self:start}
+.hide{display:none}
+.foot{text-align:center;color:#4A5566;font-size:15px;padding:32px 24px 48px}
