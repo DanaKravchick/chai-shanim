@@ -23,10 +23,17 @@ h2{font-size:34px;margin:0 0 20px}
 .post p{margin:0 0 18px}.post .b{font-weight:700}
 .pn{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:32px 0;font-weight:700}
 .soon{color:#4A5566}
-.talk{border-top:2px solid #1E2A3A;padding-top:32px;margin-top:16px}
-.talk form{display:grid;gap:14px}
-.talk label{display:grid;gap:4px;font-weight:600}
-.talk input,.talk textarea{font:inherit;font-weight:400;padding:10px 12px;border:2px solid #1E2A3A;border-radius:10px;background:#fff}
-.talk button{justify-self:start}
 .hide{display:none}
 .foot{text-align:center;color:#4A5566;font-size:15px;padding:32px 24px 48px}
+.reader{max-width:720px;margin:0 auto;padding:8px 20px 40px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:20px}
+.tab{font-weight:700;font-size:16px;text-decoration:none;color:#1E2A3A;border:2px solid #1E2A3A;border-radius:999px;padding:8px 16px;min-height:44px;display:inline-flex;align-items:center}
+.tab.on{background:#1E2A3A;color:#FBF6EC}
+.paper{background:#fff;border:2px solid #1E2A3A;border-radius:22px;padding:32px 28px}
+.post h2{font-size:clamp(30px,6vw,40px);margin:6px 0 18px}
+.talk{margin-top:28px;display:grid;gap:12px}
+.talk h2{font-size:28px;margin:0}
+.talk textarea,.talk input{font:inherit;padding:12px 14px;border:2px solid #1E2A3A;border-radius:12px;background:#fff;width:100%}
+.talk .row{display:flex;gap:10px;flex-wrap:wrap}.talk .row input{flex:1 1 180px;width:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:500px){.paper{padding:24px 18px}}
