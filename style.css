@@ -38,3 +38,8 @@ h1{margin:0;font-family:'Secular One',sans-serif;font-size:64px;line-height:1.05
 .like.on svg{fill-opacity:1}
 .like-n{min-width:1ch}
 .msgs{color:#4A5566;font-size:17px}
+.byline{font-weight:700;font-size:20px;color:#C2551F;margin-top:-16px}
+.wa{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 18px;border-radius:999px;background:#1F7A4D;color:#fff!important;font-weight:700;text-decoration:none;margin-inline-start:auto}
+.wa:hover{background:#17603C}
+.sub{margin-top:12px;padding-top:28px;border-top:2px solid #1E2A3A}
+.sub input[type=email]{text-align:right}

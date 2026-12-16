@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://danakravchick.github.io/chai-shanim/sitemap.xml
